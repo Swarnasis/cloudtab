@@ -10,7 +10,7 @@ You never need to use these names yourself. Just say what you want done.
 | **Using pages** | `navigate` `click_element` `fill_field` `select_option` `click` `type_text` `press_key` `scroll` `move_mouse` `drag` |
 | **Files** | `upload_file` `list_downloads` `get_download` `list_files` `save_file` `get_file` `delete_file` `get_upload_link` `get_download_link` |
 | **You** | `ask_human` `check_human` `list_saved_logins` |
-| **Several chats at once** | `name_agent` `list_agents` `send_message` `read_messages` `reply_message` |
+| **Several chats at once** | `name_agent` |
 | **What it learned about a site** | `list_skills` `read_skill` `update_site_skill` |
 | **Code and video** | `run_code` `render_video_on_lambda` `video_render_status` |
 
