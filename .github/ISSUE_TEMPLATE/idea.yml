@@ -1,0 +1,10 @@
+name: Question, idea or example prompt
+description: Ask something, suggest something or share a prompt that works well.
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: What's on your mind?
+      description: This is public, so please leave out private details.
+    validations:
+      required: true
