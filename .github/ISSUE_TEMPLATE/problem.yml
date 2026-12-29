@@ -1,0 +1,24 @@
+name: Something isn't working
+description: Tell us what went wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**This is public.** Please leave out passwords, tokens, private links and screenshots with personal details."
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which AI app did you use?
+      options: [ChatGPT, Claude, Cursor, Claude Code, Another app]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you ask, and what happened?
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Which website was it on? (optional)
