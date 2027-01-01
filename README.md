@@ -32,7 +32,7 @@ CloudTab isn't another AI. It's the browser for the AI you already use.
 
 ## Connect your AI
 
-You need a free [CloudTab account](https://bot.cloudtab.tech/register), a Discord account (for support) and an AWS account (the browser runs there). You can skip the AWS step at sign-up, but you need it before your AI can open a browser.
+You need a free [CloudTab account](https://bot.cloudtab.tech/register) and an AWS account (the browser runs there). You can skip the AWS step at sign-up, but you need it before your AI can open a browser. Connecting Discord, for support, is optional.
 
 Every app uses the same address:
 
