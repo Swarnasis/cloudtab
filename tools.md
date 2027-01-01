@@ -12,7 +12,7 @@ You never need to use these names yourself. Just say what you want done.
 | **You** | `ask_human` `check_human` `list_saved_logins` |
 | **Several chats at once** | `name_agent` |
 | **What it learned about a site** | `list_skills` `read_skill` `update_site_skill` |
-| **Code and video** | `run_code` `render_video_on_lambda` `video_render_status` |
+| **Code** | `run_code` |
 
 - `list_saved_logins` shows only the names of the sites, never the logins.
 - `listen` turns the sound in a browser into text.
